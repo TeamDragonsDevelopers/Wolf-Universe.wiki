@@ -27,7 +27,6 @@ Info: if by chance the pokemon doesn't ring a bell and you know it doesn't have 
 Redirect the Pokémon you spawn if you use any type of spawn
 ***
 ## Others
-> Pk!item: To see the items you have
 > Pk!buy <item shop> (minimum amount 1): to buy item
 ***
 # ![Hello](https://cdn.discordapp.com/emojis/951541330499235870.gif?size=128&quality=lossless)Pokemon Season Commands![Hello](https://cdn.discordapp.com/emojis/951541330499235870.gif?size=128&quality=lossless)
